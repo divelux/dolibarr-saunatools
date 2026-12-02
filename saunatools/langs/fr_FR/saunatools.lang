@@ -1,0 +1,107 @@
+# Sauna Tools for Dolibarr - Français
+# Copyright (C) 2026 DIVELUX Inc. - GPL-3.0-or-later
+
+ModuleSaunaToolsName = Sauna Tools
+SaunaToolsDescription = Calculateur de puissance de poêle de sauna et convertisseur °F/°C, avec un widget pour le tableau de bord
+SaunaToolsDescriptionLong = Pour les entreprises de sauna, de spa et de bien-être qui utilisent Dolibarr : dimensionner un poêle électrique ou un poêle à bois pour la cabine d'un client à partir de ses dimensions intérieures, des surfaces de verre et de pierre et des murs en rondins, selon les règles publiées par les fabricants de poêles (Harvia, HUUM), et convertir les relevés de thermomètre entre Fahrenheit et Celsius. Unités métriques ou pieds et pouces. Aucune table en base de données, aucune requête externe.
+SaunaToolsMenu = Outils sauna
+SaunaToolsHeaterCalculator = Calculateur de puissance de poêle de sauna
+SaunaToolsConverter = Convertisseur °F / °C pour le sauna
+SaunaToolsWidget = Outils sauna
+SaunaToolsSetup = Configuration de Sauna Tools
+STSetupUnit = Unités affichées à l'ouverture du calculateur
+STSetupHeater = Type de poêle sélectionné à l'ouverture
+STSetupWidgetHint = Le widget « Outils sauna » (convertisseur °F/°C et relevés courants) peut être ajouté à la page d'accueil depuis la liste des widgets de la page d'accueil.
+STAboutAuthor = Réalisé par DIVELUX, une petite marque familiale d'Irvine (Californie) qui fabrique des chapeaux de sauna en laine faits main. Le code a été écrit avec l'aide d'un assistant de programmation IA et il est vérifié par des tests automatiques par rapport à notre calculateur JavaScript d'origine.
+STAboutLicense = Licence : GNU GPL v3 ou ultérieure. Support : aucun support garanti ; les questions sont les bienvenues via la page de contact du site ci-dessous (en anglais uniquement).
+STIntro = Calculez la puissance du poêle d'une cabine de sauna à partir de ses mesures intérieures. Les règles proviennent des guides de dimensionnement publiés par les fabricants de poêles (Harvia, HUUM). Vérifiez toujours auprès du fabricant du poêle que vous vendez ou installez.
+STUnits = Unités
+STUnitM = Mètres
+STUnitFt = Pieds et pouces
+STUnitsHint = Après un changement d'unités, appuyez sur le bouton : la cabine est conservée dans les nouvelles unités.
+STHeater = Poêle
+STHeaterElectric = Électrique
+STHeaterWood = À bois
+STRoom = Dimensions intérieures de la cabine
+STLength = Longueur
+STWidth = Largeur
+STHeight = Hauteur sous plafond
+STSurfaces = Surfaces sans isolation derrière elles
+STGlass = Verre : porte, fenêtre, paroi
+STMasonry = Pierre, carrelage, brique, béton
+STAreaHintFt = Surface = largeur × hauteur. Une porte vitrée de 2 ft de large et 6 ft de haut fait 12 sq ft. Laissez 0 s'il n'y en a pas.
+STAreaHintM = Surface = largeur × hauteur. Une porte vitrée de 0,6 m de large et 1,9 m de haut fait 1,14 m². Laissez 0 s'il n'y en a pas.
+STLog = Les murs intérieurs sont en rondins nus, sans isolation ni lambris
+STSubmit = Calculer la puissance du poêle
+STCheckHead = Vérifiez les valeurs
+STErrMissingLength = Saisissez la longueur.
+STErrMissingWidth = Saisissez la largeur.
+STErrMissingHeight = Saisissez la hauteur.
+STErrRangeLength = Vérifiez la longueur : ce calculateur couvre les cabines de 3 ft à 19 ft 8 in (0,9 à 6 m) de côté.
+STErrRangeWidth = Vérifiez la largeur : ce calculateur couvre les cabines de 3 ft à 19 ft 8 in (0,9 à 6 m) de côté.
+STErrRangeHeight = Vérifiez la hauteur : ce calculateur couvre les plafonds de 5 ft 7 in à 9 ft 10 in (1,7 à 3 m).
+STErrRangeGlass = Vérifiez la surface de verre.
+STErrRangeMasonry = Vérifiez la surface de pierre, de carrelage ou de brique.
+STErrFaces = Le verre et la pierre dépassent la surface totale de cette cabine. Vérifiez les surfaces.
+STKickerElectric = Poêle électrique pour cette cabine
+STHeadlineKw = %s à %s kW
+STSubElectricPlain = Cette cabine a un volume de %s. Choisissez un poêle dont la plage de volume indiquée inclut ce volume, idéalement vers le milieu.
+STSubElectricLog = Avec les murs en rondins pris en compte, cette cabine chauffe comme une cabine de %s. Choisissez un poêle dont la plage de volume indiquée inclut ce volume, idéalement vers le milieu.
+STSubElectricCold = Avec les surfaces froides prises en compte, cette cabine chauffe comme une cabine de %s. Choisissez un poêle dont la plage de volume indiquée inclut ce volume, idéalement vers le milieu.
+STSubElectricBoth = Avec les murs en rondins et les surfaces froides pris en compte, cette cabine chauffe comme une cabine de %s. Choisissez un poêle dont la plage de volume indiquée inclut ce volume, idéalement vers le milieu.
+STKickerWood = Poêle à bois pour cette cabine
+STHeadlineWood = Un poêle pour %s
+STSubWood = Les poêles à bois se choisissent selon le volume de cabine qu'ils peuvent chauffer, pas en kilowatts. Cherchez-en un dont la plage indiquée inclut %s, idéalement vers le milieu.
+STM3 = %s m³
+STCuFt = %s cu ft
+STStatVolume = Volume de la cabine
+STStatSurface = Verre et pierre
+STStatSurfaceAdds = comptent pour %s de plus
+STStatSurfaceNone = rien à ajouter
+STStatLog = Murs en rondins
+STStatCalc = Volume calculé
+STNo = Non
+STNoteSurface = Le verre et la pierre représentent %s %% du volume calculé. Avec autant de surface non isolée, demandez conseil au fabricant avant d'acheter.
+STNoteLog = Les murs en rondins nus absorbent la chaleur : le volume de la cabine est donc multiplié par 1,5 (Harvia).
+STNoteTallFt = Un plafond haut ajoute de l'air à chauffer. Chaque pied de hauteur supplémentaire ajoute %s cu ft à cette cabine.
+STNoteTallM = Un plafond haut ajoute de l'air à chauffer. Chaque 10 cm de hauteur supplémentaire ajoutent %s m³ à cette cabine.
+STRulesHeading = La même cabine selon chaque règle publiée
+STRulesColRule = Règle
+STRulesColSurface = Le verre et la pierre comptent pour
+STRulesColVolume = Volume calculé
+STRuleHuumNA = HUUM, fiche nord-américaine
+STRuleLogSuffix = (murs en rondins × 1,5)
+STPerFt = %s cu ft par sq ft
+STPerM = %s m³ par m²
+STRuleAsk = demandez au fabricant
+STRuleKw = %s, %s kW à raison de 1 kW par m³
+STRulesNoteLog = HUUM compte un mur en rondins comme une surface non isolée selon sa surface, au lieu d'appliquer un coefficient ; ce calculateur ne devine donc pas de valeur HUUM pour une cabine en rondins.
+STRulesNoteCold = Les fabricants ne sont pas d'accord sur le poids d'une surface froide. Le résultat ci-dessus utilise la valeur de Harvia, celle du milieu.
+STRulesNoteNone = Sans verre ni pierre à ajouter, les trois règles donnent le même volume.
+STWarning = Vérifiez toujours auprès du fabricant du poêle et d'un électricien qualifié. Il s'agit d'une estimation empirique : elle ne voit ni l'isolation, ni la ventilation, ni le climat, ni le câblage. La notice du poêle fait foi pour le volume de la cabine, les distances de sécurité, le disjoncteur et la section des câbles.
+STMethodHeading = Comment la puissance est calculée
+STMethod1 = Volume de la cabine : longueur × largeur × hauteur sous plafond, mesurées à l'intérieur de la cabine.
+STMethod2 = Surfaces froides : le verre, la pierre, le carrelage, la brique et le béton sans isolation derrière eux absorbent la chaleur. Harvia compte chaque mètre carré de telle surface comme 1,2 m³ de volume supplémentaire (environ 3,9 cu ft par sq ft). HUUM compte 1 m³.
+STMethod3 = Murs en rondins : si les murs intérieurs sont en rondins nus, Harvia multiplie le volume de la cabine par 1,5.
+STMethod4 = Du volume à la puissance : Harvia et HUUM retiennent tous deux une moyenne de 1 kW de puissance de poêle par mètre cube de volume calculé. C'est le haut de la plage affichée.
+STMethod5 = Le bas de la plage : l'exemple chiffré de Harvia attribue à un volume calculé d'environ 8,5 m³ une puissance minimale de 6 kW. C'est le même rapport que la règle rapide citée par de nombreux revendeurs nord-américains, 1 kW pour 50 cu ft.
+STMethod6 = Les poêles à bois se choisissent selon le volume de cabine qu'ils peuvent chauffer, pas en kilowatts ; pour un poêle à bois, le résultat est donc uniquement le volume calculé.
+STSources = Sources : support Harvia, « How do I select the correct heater power? » ; guide de dimensionnement HUUM et fiche nord-américaine « Sizing Your HUUM ».
+STTValue = Température
+STTFromF = °F vers °C
+STTFromC = °C vers °F
+STTSubmit = Convertir
+STTResult = %s = %s
+STTEmpty = Saisissez une température et appuyez sur Convertir.
+STTErrMissing = Saisissez une température, par exemple 180 °F ou 80 °C.
+STTErrRange = Saisissez une température entre -60 et 300.
+STTFormulaF = Formule : °C = (°F − 32) × 5 ÷ 9
+STTFormulaC = Formule : °F = °C × 9 ÷ 5 + 32
+STTTableCaption = Relevés de thermomètre de sauna courants, arrondis à une décimale
+STBoxHeaterLink = Calculateur de puissance de poêle de sauna →
+STCredit = Sauna Tools par DIVELUX. D'autres outils sauna gratuits :
+
+# Module number 493321
+Module493321Name = Sauna Tools
+Module493321Desc = Calculateur de puissance de poêle de sauna et convertisseur °F/°C, avec un widget pour le tableau de bord
+Permission49332101 = Utiliser le calculateur de poêle de sauna et le convertisseur de température

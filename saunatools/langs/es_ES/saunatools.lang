@@ -1,0 +1,107 @@
+# Sauna Tools for Dolibarr - Español
+# Copyright (C) 2026 DIVELUX Inc. - GPL-3.0-or-later
+
+ModuleSaunaToolsName = Sauna Tools
+SaunaToolsDescription = Calculadora de potencia de estufa de sauna y conversor °F/°C, con un widget para el panel de inicio
+SaunaToolsDescriptionLong = Para empresas de sauna, spa y bienestar que trabajan con Dolibarr: dimensionar una estufa eléctrica o de leña para la cabina de un cliente a partir de sus medidas interiores, las superficies de vidrio y piedra y las paredes de troncos, con las reglas publicadas por los fabricantes de estufas (Harvia, HUUM), y convertir lecturas de termómetro entre Fahrenheit y Celsius. Sistema métrico o pies y pulgadas. Sin tablas en la base de datos ni peticiones externas.
+SaunaToolsMenu = Herramientas de sauna
+SaunaToolsHeaterCalculator = Calculadora de potencia de estufa de sauna
+SaunaToolsConverter = Conversor °F / °C para sauna
+SaunaToolsWidget = Herramientas de sauna
+SaunaToolsSetup = Configuración de Sauna Tools
+STSetupUnit = Unidades con las que se abre la calculadora
+STSetupHeater = Tipo de estufa con el que se abre la calculadora
+STSetupWidgetHint = El widget «Herramientas de sauna» (conversor °F/°C y lecturas habituales) se puede añadir a la página de inicio desde la lista de widgets de la página de inicio.
+STAboutAuthor = Creado por DIVELUX, una pequeña marca familiar de Irvine (California) que fabrica gorros de sauna de lana hechos a mano. El código se escribió con la ayuda de un asistente de programación con IA y se comprueba con pruebas automáticas frente a nuestra calculadora JavaScript original.
+STAboutLicense = Licencia: GNU GPL v3 o posterior. Soporte: no se garantiza; las preguntas son bienvenidas a través de la página de contacto del sitio web indicado abajo (solo en inglés).
+STIntro = Calcule la potencia de la estufa para una cabina de sauna a partir de sus medidas interiores. Las reglas proceden de las guías de dimensionamiento publicadas por los fabricantes de estufas (Harvia, HUUM). Confírmelo siempre con el fabricante de la estufa que vende o instala.
+STUnits = Unidades
+STUnitM = Metros
+STUnitFt = Pies y pulgadas
+STUnitsHint = Después de cambiar de unidades, pulse el botón: la cabina se conserva en las nuevas unidades.
+STHeater = Estufa
+STHeaterElectric = Eléctrica
+STHeaterWood = De leña
+STRoom = Medidas interiores de la cabina
+STLength = Largo
+STWidth = Ancho
+STHeight = Altura del techo
+STSurfaces = Superficies sin aislamiento detrás
+STGlass = Vidrio: puerta, ventana, pared
+STMasonry = Piedra, azulejo, ladrillo, hormigón
+STAreaHintFt = Superficie = ancho × alto. Una puerta de vidrio de 2 ft de ancho y 6 ft de alto tiene 12 sq ft. Deje 0 si no hay.
+STAreaHintM = Superficie = ancho × alto. Una puerta de vidrio de 0,6 m de ancho y 1,9 m de alto tiene 1,14 m². Deje 0 si no hay.
+STLog = Las paredes interiores son de troncos sin revestir, sin aislamiento ni friso
+STSubmit = Calcular la potencia de la estufa
+STCheckHead = Revise los datos
+STErrMissingLength = Introduzca el largo.
+STErrMissingWidth = Introduzca el ancho.
+STErrMissingHeight = Introduzca la altura.
+STErrRangeLength = Revise el largo: esta calculadora cubre cabinas de 3 ft a 19 ft 8 in (0,9 a 6 m) por lado.
+STErrRangeWidth = Revise el ancho: esta calculadora cubre cabinas de 3 ft a 19 ft 8 in (0,9 a 6 m) por lado.
+STErrRangeHeight = Revise la altura: esta calculadora cubre techos de 5 ft 7 in a 9 ft 10 in (1,7 a 3 m).
+STErrRangeGlass = Revise la superficie de vidrio.
+STErrRangeMasonry = Revise la superficie de piedra, azulejo o ladrillo.
+STErrFaces = El vidrio y la piedra suman más que toda la superficie de esta cabina. Revise las superficies.
+STKickerElectric = Estufa eléctrica para esta cabina
+STHeadlineKw = De %s a %s kW
+STSubElectricPlain = Esta cabina tiene un volumen de %s. Elija una estufa cuyo rango de volumen indicado incluya ese volumen, idealmente hacia la mitad.
+STSubElectricLog = Contando las paredes de troncos, esta cabina se calienta como una de %s. Elija una estufa cuyo rango de volumen indicado incluya ese volumen, idealmente hacia la mitad.
+STSubElectricCold = Contando las superficies frías, esta cabina se calienta como una de %s. Elija una estufa cuyo rango de volumen indicado incluya ese volumen, idealmente hacia la mitad.
+STSubElectricBoth = Contando las paredes de troncos y las superficies frías, esta cabina se calienta como una de %s. Elija una estufa cuyo rango de volumen indicado incluya ese volumen, idealmente hacia la mitad.
+STKickerWood = Estufa de leña para esta cabina
+STHeadlineWood = Una estufa para %s
+STSubWood = Las estufas de leña se venden según el volumen de cabina para el que sirven, no por kilovatios. Busque una cuyo rango indicado incluya %s, idealmente hacia la mitad.
+STM3 = %s m³
+STCuFt = %s cu ft
+STStatVolume = Volumen de la cabina
+STStatSurface = Vidrio y piedra
+STStatSurfaceAdds = cuentan como %s más
+STStatSurfaceNone = nada que añadir
+STStatLog = Paredes de troncos
+STStatCalc = Volumen calculado
+STNo = No
+STNoteSurface = El vidrio y la piedra suponen el %s %% del volumen calculado. Con tanta superficie sin aislar, consulte al fabricante antes de comprar.
+STNoteLog = Las paredes de troncos sin revestir absorben calor, por eso el volumen de la cabina se multiplica por 1,5 (Harvia).
+STNoteTallFt = Un techo alto añade aire que calentar. Cada pie de altura adicional añade %s cu ft a esta cabina.
+STNoteTallM = Un techo alto añade aire que calentar. Cada 10 cm de altura adicional añaden %s m³ a esta cabina.
+STRulesHeading = La misma cabina según cada regla publicada
+STRulesColRule = Regla
+STRulesColSurface = El vidrio y la piedra cuentan como
+STRulesColVolume = Volumen calculado
+STRuleHuumNA = HUUM, hoja norteamericana
+STRuleLogSuffix = (paredes de troncos × 1,5)
+STPerFt = %s cu ft por sq ft
+STPerM = %s m³ por m²
+STRuleAsk = consulte al fabricante
+STRuleKw = %s, %s kW a 1 kW por m³
+STRulesNoteLog = HUUM cuenta una pared de troncos como superficie sin aislar según su área en lugar de aplicar un factor, así que esta calculadora no estima una cifra de HUUM para una cabina de troncos.
+STRulesNoteCold = Los fabricantes no coinciden en cuánto cuesta una superficie fría. El resultado de arriba usa la cifra de Harvia, la intermedia.
+STRulesNoteNone = Sin vidrio ni piedra que añadir, las tres reglas dan el mismo volumen.
+STWarning = Confírmelo siempre con el fabricante de la estufa y con un electricista autorizado. Es una estimación orientativa: no conoce el aislamiento, la ventilación, el clima ni la instalación eléctrica. El manual de la estufa tiene la última palabra sobre el volumen de la cabina, las distancias de seguridad, el interruptor y la sección del cable.
+STMethodHeading = Cómo se calcula la potencia
+STMethod1 = Volumen de la cabina: largo × ancho × altura del techo, medidos dentro de la cabina.
+STMethod2 = Superficies frías: el vidrio, la piedra, el azulejo, el ladrillo y el hormigón sin aislamiento detrás absorben calor. Harvia cuenta cada metro cuadrado de esa superficie como 1,2 m³ de volumen adicional (unos 3,9 cu ft por cada sq ft). HUUM cuenta 1 m³.
+STMethod3 = Paredes de troncos: si las paredes interiores son de troncos sin revestir, Harvia multiplica el volumen de la cabina por 1,5.
+STMethod4 = Del volumen a la potencia: Harvia y HUUM sitúan la media en 1 kW de potencia de estufa por cada metro cúbico de volumen calculado. Es el extremo superior del rango mostrado.
+STMethod5 = El extremo inferior del rango: el ejemplo de cálculo de Harvia asigna a un volumen calculado de unos 8,5 m³ un mínimo de 6 kW. Es la misma proporción que la regla rápida que citan muchos distribuidores norteamericanos, 1 kW por cada 50 cu ft.
+STMethod6 = Las estufas de leña se venden según el volumen de cabina para el que sirven, no por kilovatios; por eso, para una estufa de leña el resultado es solo el volumen calculado.
+STSources = Fuentes: soporte de Harvia, «How do I select the correct heater power?»; guía de dimensionamiento de HUUM y la hoja norteamericana «Sizing Your HUUM».
+STTValue = Temperatura
+STTFromF = °F a °C
+STTFromC = °C a °F
+STTSubmit = Convertir
+STTResult = %s son %s
+STTEmpty = Escriba una temperatura y pulse Convertir.
+STTErrMissing = Introduzca una temperatura, por ejemplo 180 °F u 80 °C.
+STTErrRange = Introduzca una temperatura entre -60 y 300.
+STTFormulaF = Fórmula: °C = (°F − 32) × 5 ÷ 9
+STTFormulaC = Fórmula: °F = °C × 9 ÷ 5 + 32
+STTTableCaption = Lecturas habituales del termómetro de sauna, redondeadas a un decimal
+STBoxHeaterLink = Calculadora de potencia de estufa de sauna →
+STCredit = Sauna Tools de DIVELUX. Más herramientas de sauna gratuitas:
+
+# Module number 493321
+Module493321Name = Sauna Tools
+Module493321Desc = Calculadora de potencia de estufa de sauna y conversor °F/°C, con un widget para el panel de inicio
+Permission49332101 = Usar la calculadora de estufa de sauna y el conversor de temperatura

@@ -1,0 +1,107 @@
+# Sauna Tools for Dolibarr - Deutsch
+# Copyright (C) 2026 DIVELUX Inc. - GPL-3.0-or-later
+
+ModuleSaunaToolsName = Sauna Tools
+SaunaToolsDescription = Saunaofen-Rechner und °F/°C-Umrechner, mit Widget für die Startseite
+SaunaToolsDescriptionLong = Für Sauna-, Spa- und Wellnessbetriebe, die mit Dolibarr arbeiten: einen Elektroofen oder Holzofen für die Kabine eines Kunden aus Innenmaßen, Glas- und Steinflächen und Massivholzwänden nach den veröffentlichten Regeln der Ofenhersteller (Harvia, HUUM) auslegen und Thermometerwerte zwischen Fahrenheit und Celsius umrechnen. Meter oder Fuß und Zoll. Keine Datenbanktabellen, keine externen Anfragen.
+SaunaToolsMenu = Sauna-Werkzeuge
+SaunaToolsHeaterCalculator = Saunaofen-Rechner
+SaunaToolsConverter = Sauna-Umrechner °F / °C
+SaunaToolsWidget = Sauna-Werkzeuge
+SaunaToolsSetup = Einstellungen Sauna Tools
+STSetupUnit = Einheiten beim Öffnen des Rechners
+STSetupHeater = Ofenart beim Öffnen des Rechners
+STSetupWidgetHint = Das Widget „Sauna-Werkzeuge“ (°F/°C-Umrechner und übliche Werte) kann über die Widget-Liste der Startseite hinzugefügt werden.
+STAboutAuthor = Von DIVELUX, einer kleinen Familienmarke aus Irvine, Kalifornien, die handgemachte Saunahüte aus Wolle herstellt. Der Code entstand mit Hilfe eines KI-Programmierassistenten und wird durch automatische Tests mit unserem ursprünglichen JavaScript-Rechner verglichen.
+STAboutLicense = Lizenz: GNU GPL v3 oder später. Support: nicht zugesagt; Fragen sind über die Kontaktseite der unten genannten Website willkommen (nur auf Englisch).
+STIntro = Berechnen Sie die Ofengröße für eine Saunakabine aus ihren Innenmaßen. Die Regeln stammen aus den veröffentlichten Auslegungshinweisen der Ofenhersteller (Harvia, HUUM). Klären Sie das Ergebnis immer mit dem Hersteller des Ofens ab, den Sie verkaufen oder einbauen.
+STUnits = Einheiten
+STUnitM = Meter
+STUnitFt = Fuß und Zoll
+STUnitsHint = Nach dem Wechsel der Einheiten auf die Schaltfläche drücken: die Kabine wird in den neuen Einheiten übernommen.
+STHeater = Ofen
+STHeaterElectric = Elektroofen
+STHeaterWood = Holzofen
+STRoom = Innenmaße der Saunakabine
+STLength = Länge
+STWidth = Breite
+STHeight = Deckenhöhe
+STSurfaces = Flächen ohne Dämmung dahinter
+STGlass = Glas: Tür, Fenster, Wand
+STMasonry = Stein, Fliesen, Ziegel, Beton
+STAreaHintFt = Fläche = Breite mal Höhe. Eine Glastür von 2 ft Breite und 6 ft Höhe hat 12 sq ft. Gibt es keine, 0 stehen lassen.
+STAreaHintM = Fläche = Breite mal Höhe. Eine Glastür von 0,6 m Breite und 1,9 m Höhe hat 1,14 m². Gibt es keine, 0 stehen lassen.
+STLog = Die Innenwände sind nackte Massivholzbalken, ohne Dämmung oder Paneele
+STSubmit = Ofengröße berechnen
+STCheckHead = Bitte Angaben prüfen
+STErrMissingLength = Bitte die Länge eingeben.
+STErrMissingWidth = Bitte die Breite eingeben.
+STErrMissingHeight = Bitte die Höhe eingeben.
+STErrRangeLength = Länge prüfen: Der Rechner deckt Kabinen von 3 ft bis 19 ft 8 in (0,9 bis 6 m) Seitenlänge ab.
+STErrRangeWidth = Breite prüfen: Der Rechner deckt Kabinen von 3 ft bis 19 ft 8 in (0,9 bis 6 m) Seitenlänge ab.
+STErrRangeHeight = Höhe prüfen: Der Rechner deckt Deckenhöhen von 5 ft 7 in bis 9 ft 10 in (1,7 bis 3 m) ab.
+STErrRangeGlass = Glasfläche prüfen.
+STErrRangeMasonry = Stein-, Fliesen- oder Ziegelfläche prüfen.
+STErrFaces = Glas und Stein zusammen sind größer als die gesamte Oberfläche dieser Kabine. Bitte die Flächen prüfen.
+STKickerElectric = Elektroofen für diese Kabine
+STHeadlineKw = %s bis %s kW
+STSubElectricPlain = Diese Kabine hat ein Volumen von %s. Wählen Sie einen Ofen, dessen angegebener Raumbereich dieses Volumen einschließt, am besten etwa in der Mitte.
+STSubElectricLog = Mit den Massivholzwänden gerechnet heizt sich diese Kabine wie eine von %s. Wählen Sie einen Ofen, dessen angegebener Raumbereich dieses Volumen einschließt, am besten etwa in der Mitte.
+STSubElectricCold = Mit den kalten Flächen gerechnet heizt sich diese Kabine wie eine von %s. Wählen Sie einen Ofen, dessen angegebener Raumbereich dieses Volumen einschließt, am besten etwa in der Mitte.
+STSubElectricBoth = Mit Massivholzwänden und kalten Flächen gerechnet heizt sich diese Kabine wie eine von %s. Wählen Sie einen Ofen, dessen angegebener Raumbereich dieses Volumen einschließt, am besten etwa in der Mitte.
+STKickerWood = Holzofen für diese Kabine
+STHeadlineWood = Ein Ofen für %s
+STSubWood = Holzöfen werden nach dem Raumvolumen angeboten, für das sie geeignet sind, nicht nach Kilowatt. Suchen Sie einen, dessen angegebener Bereich %s einschließt, am besten etwa in der Mitte.
+STM3 = %s m³
+STCuFt = %s cu ft
+STStatVolume = Raumvolumen
+STStatSurface = Glas und Stein
+STStatSurfaceAdds = zählt als %s mehr
+STStatSurfaceNone = nichts hinzuzurechnen
+STStatLog = Massivholzwände
+STStatCalc = Rechnerisches Volumen
+STNo = Nein
+STNoteSurface = Glas und Stein machen %s %% des rechnerischen Volumens aus. Bei so viel ungedämmter Fläche vor dem Kauf beim Hersteller nachfragen.
+STNoteLog = Nackte Massivholzwände nehmen Wärme auf, deshalb wird das Raumvolumen mit 1,5 multipliziert (Harvia).
+STNoteTallFt = Eine hohe Decke bedeutet mehr Luft zum Aufheizen. Jeder zusätzliche Fuß Höhe fügt dieser Kabine %s cu ft hinzu.
+STNoteTallM = Eine hohe Decke bedeutet mehr Luft zum Aufheizen. Jede zusätzlichen 10 cm Höhe fügen dieser Kabine %s m³ hinzu.
+STRulesHeading = Dieselbe Kabine nach jeder veröffentlichten Regel
+STRulesColRule = Regel
+STRulesColSurface = Glas und Stein zählen als
+STRulesColVolume = Rechnerisches Volumen
+STRuleHuumNA = HUUM, nordamerikanisches Datenblatt
+STRuleLogSuffix = (Massivholzwände × 1,5)
+STPerFt = %s cu ft je sq ft
+STPerM = %s m³ je m²
+STRuleAsk = beim Hersteller fragen
+STRuleKw = %s, %s kW bei 1 kW je m³
+STRulesNoteLog = HUUM rechnet eine Massivholzwand nach ihrer Fläche als ungedämmte Fläche statt mit einem Faktor, deshalb schätzt dieser Rechner keinen HUUM-Wert für eine Massivholzkabine.
+STRulesNoteCold = Die Hersteller bewerten kalte Flächen unterschiedlich. Das Ergebnis oben verwendet den Wert von Harvia, den mittleren.
+STRulesNoteNone = Ohne Glas oder Stein ergeben alle drei Regeln dasselbe Volumen.
+STWarning = Immer mit dem Ofenhersteller und einer Elektrofachkraft abklären. Dies ist eine Faustformel: Sie kennt weder Dämmung, Lüftung, Klima noch Verkabelung. Maßgeblich für Raumvolumen, Sicherheitsabstände, Absicherung und Leitungsquerschnitt ist die Anleitung des Ofens.
+STMethodHeading = So wird die Ofengröße berechnet
+STMethod1 = Raumvolumen: Länge mal Breite mal Deckenhöhe, innen in der Kabine gemessen.
+STMethod2 = Kalte Flächen: Glas, Stein, Fliesen, Ziegel und Beton ohne Dämmung dahinter nehmen Wärme auf. Harvia rechnet jeden Quadratmeter solcher Fläche als 1,2 m³ zusätzliches Raumvolumen (etwa 3,9 cu ft je sq ft). HUUM rechnet 1 m³.
+STMethod3 = Massivholzwände: Bestehen die Innenwände aus nackten Massivholzbalken, multipliziert Harvia das Raumvolumen mit 1,5.
+STMethod4 = Vom Volumen zur Leistung: Harvia und HUUM setzen im Mittel 1 kW Ofenleistung je Kubikmeter rechnerisches Volumen an. Das ist das obere Ende des angezeigten Bereichs.
+STMethod5 = Das untere Ende des Bereichs: Im Rechenbeispiel von Harvia wird ein rechnerisches Volumen von etwa 8,5 m³ mit mindestens 6 kW ausgelegt. Das entspricht der Faustregel vieler nordamerikanischer Händler, 1 kW je 50 cu ft.
+STMethod6 = Holzöfen werden nach dem Raumvolumen angeboten, für das sie geeignet sind, nicht nach Kilowatt; für einen Holzofen ist das Ergebnis deshalb nur das rechnerische Volumen.
+STSources = Quellen: Harvia-Support, „How do I select the correct heater power?“; Auslegungshinweise von HUUM und das nordamerikanische Datenblatt „Sizing Your HUUM“.
+STTValue = Temperatur
+STTFromF = °F in °C
+STTFromC = °C in °F
+STTSubmit = Umrechnen
+STTResult = %s sind %s
+STTEmpty = Temperatur eingeben und auf Umrechnen drücken.
+STTErrMissing = Bitte eine Temperatur eingeben, zum Beispiel 180 °F oder 80 °C.
+STTErrRange = Bitte eine Temperatur zwischen -60 und 300 eingeben.
+STTFormulaF = Formel: °C = (°F − 32) × 5 ÷ 9
+STTFormulaC = Formel: °F = °C × 9 ÷ 5 + 32
+STTTableCaption = Übliche Werte von Saunathermometern, auf eine Nachkommastelle gerundet
+STBoxHeaterLink = Saunaofen-Rechner →
+STCredit = Sauna Tools von DIVELUX. Weitere kostenlose Sauna-Werkzeuge:
+
+# Module number 493321
+Module493321Name = Sauna Tools
+Module493321Desc = Saunaofen-Rechner und °F/°C-Umrechner, mit Widget für die Startseite
+Permission49332101 = Saunaofen-Rechner und Temperatur-Umrechner verwenden

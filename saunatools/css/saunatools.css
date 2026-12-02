@@ -1,0 +1,17 @@
+/* Sauna Tools for Dolibarr (c) 2026 DIVELUX Inc., GPL-3.0-or-later */
+.st .st-group { margin: 0 0 12px; }
+.st fieldset.st-group { border: 1px solid #ddd; border-radius: 4px; padding: 8px 12px; }
+.st fieldset.st-group legend { padding: 0 4px; font-weight: bold; }
+.st .st-grid { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.st .st-in { display: inline-flex; flex-direction: column; gap: 2px; }
+.st .st-lab { font-weight: 600; }
+.st .st-check { display: block; margin-top: 8px; }
+.st .st-result { margin: 12px 0; }
+.st .st-headline { font-size: 1.5em; font-weight: bold; margin: 4px 0; }
+.st .st-stats, .st .st-rules, .st .st-ttable { margin: 8px 0; }
+.st .st-notes { margin: 8px 0 8px 18px; }
+.st input[aria-invalid="true"] { border-color: #a00 !important; }
+.st details.st-method { margin-top: 12px; }
+.st details.st-method summary { cursor: pointer; font-weight: 600; }
+.st .st-ttable caption { caption-side: top; text-align: left; }
+.st-box-form { margin: 2px 0; }

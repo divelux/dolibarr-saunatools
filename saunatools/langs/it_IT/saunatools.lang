@@ -1,0 +1,107 @@
+# Sauna Tools for Dolibarr - Italiano
+# Copyright (C) 2026 DIVELUX Inc. - GPL-3.0-or-later
+
+ModuleSaunaToolsName = Sauna Tools
+SaunaToolsDescription = Calcolatore della potenza della stufa per sauna e convertitore °F/°C, con un widget per la home
+SaunaToolsDescriptionLong = Per aziende di sauna, spa e benessere che usano Dolibarr: dimensionare una stufa elettrica o a legna per la cabina di un cliente a partire dalle misure interne, dalle superfici di vetro e pietra e dalle pareti in tronchi, secondo le regole pubblicate dai produttori di stufe (Harvia, HUUM), e convertire le letture del termometro tra Fahrenheit e Celsius. Sistema metrico oppure piedi e pollici. Nessuna tabella nel database, nessuna richiesta esterna.
+SaunaToolsMenu = Strumenti sauna
+SaunaToolsHeaterCalculator = Calcolatore della potenza della stufa per sauna
+SaunaToolsConverter = Convertitore °F / °C per sauna
+SaunaToolsWidget = Strumenti sauna
+SaunaToolsSetup = Impostazioni di Sauna Tools
+STSetupUnit = Unità con cui si apre il calcolatore
+STSetupHeater = Tipo di stufa con cui si apre il calcolatore
+STSetupWidgetHint = Il widget «Strumenti sauna» (convertitore °F/°C e letture comuni) si può aggiungere alla home dall'elenco dei widget della home.
+STAboutAuthor = Realizzato da DIVELUX, un piccolo marchio di famiglia di Irvine (California) che produce cappelli da sauna in lana fatti a mano. Il codice è stato scritto con l'aiuto di un assistente di programmazione basato sull'IA ed è verificato da test automatici rispetto al nostro calcolatore JavaScript originale.
+STAboutLicense = Licenza: GNU GPL v3 o successiva. Supporto: nessun supporto garantito; le domande sono benvenute tramite la pagina dei contatti del sito indicato sotto (solo in inglese).
+STIntro = Calcola la potenza della stufa per una cabina sauna a partire dalle sue misure interne. Le regole provengono dalle guide al dimensionamento pubblicate dai produttori di stufe (Harvia, HUUM). Verifica sempre con il produttore della stufa che vendi o installi.
+STUnits = Unità
+STUnitM = Metri
+STUnitFt = Piedi e pollici
+STUnitsHint = Dopo aver cambiato unità premi il pulsante: la cabina viene mantenuta nelle nuove unità.
+STHeater = Stufa
+STHeaterElectric = Elettrica
+STHeaterWood = A legna
+STRoom = Misure interne della cabina
+STLength = Lunghezza
+STWidth = Larghezza
+STHeight = Altezza del soffitto
+STSurfaces = Superfici senza isolamento dietro
+STGlass = Vetro: porta, finestra, parete
+STMasonry = Pietra, piastrelle, mattoni, calcestruzzo
+STAreaHintFt = Superficie = larghezza × altezza. Una porta in vetro larga 2 ft e alta 6 ft misura 12 sq ft. Lascia 0 se non ce ne sono.
+STAreaHintM = Superficie = larghezza × altezza. Una porta in vetro larga 0,6 m e alta 1,9 m misura 1,14 m². Lascia 0 se non ce ne sono.
+STLog = Le pareti interne sono in tronchi a vista, senza isolamento né perlinatura
+STSubmit = Calcola la potenza della stufa
+STCheckHead = Controlla i valori
+STErrMissingLength = Inserisci la lunghezza.
+STErrMissingWidth = Inserisci la larghezza.
+STErrMissingHeight = Inserisci l'altezza.
+STErrRangeLength = Controlla la lunghezza: questo calcolatore copre cabine da 3 ft a 19 ft 8 in (da 0,9 a 6 m) per lato.
+STErrRangeWidth = Controlla la larghezza: questo calcolatore copre cabine da 3 ft a 19 ft 8 in (da 0,9 a 6 m) per lato.
+STErrRangeHeight = Controlla l'altezza: questo calcolatore copre soffitti da 5 ft 7 in a 9 ft 10 in (da 1,7 a 3 m).
+STErrRangeGlass = Controlla la superficie di vetro.
+STErrRangeMasonry = Controlla la superficie di pietra, piastrelle o mattoni.
+STErrFaces = Vetro e pietra insieme superano l'intera superficie di questa cabina. Controlla le superfici.
+STKickerElectric = Stufa elettrica per questa cabina
+STHeadlineKw = Da %s a %s kW
+STSubElectricPlain = Questa cabina ha un volume di %s. Scegli una stufa il cui intervallo di volume dichiarato comprenda questo volume, idealmente verso il centro.
+STSubElectricLog = Contando le pareti in tronchi, questa cabina si scalda come una di %s. Scegli una stufa il cui intervallo di volume dichiarato comprenda questo volume, idealmente verso il centro.
+STSubElectricCold = Contando le superfici fredde, questa cabina si scalda come una di %s. Scegli una stufa il cui intervallo di volume dichiarato comprenda questo volume, idealmente verso il centro.
+STSubElectricBoth = Contando le pareti in tronchi e le superfici fredde, questa cabina si scalda come una di %s. Scegli una stufa il cui intervallo di volume dichiarato comprenda questo volume, idealmente verso il centro.
+STKickerWood = Stufa a legna per questa cabina
+STHeadlineWood = Una stufa per %s
+STSubWood = Le stufe a legna si scelgono in base al volume di cabina per cui sono adatte, non in kilowatt. Cercane una il cui intervallo dichiarato comprenda %s, idealmente verso il centro.
+STM3 = %s m³
+STCuFt = %s cu ft
+STStatVolume = Volume della cabina
+STStatSurface = Vetro e pietra
+STStatSurfaceAdds = valgono %s in più
+STStatSurfaceNone = niente da aggiungere
+STStatLog = Pareti in tronchi
+STStatCalc = Volume calcolato
+STNo = No
+STNoteSurface = Vetro e pietra rappresentano il %s%% del volume calcolato. Con tanta superficie non isolata, chiedi al produttore prima di acquistare.
+STNoteLog = Le pareti in tronchi a vista assorbono calore, quindi il volume della cabina viene moltiplicato per 1,5 (Harvia).
+STNoteTallFt = Un soffitto alto aggiunge aria da riscaldare. Ogni piede di altezza in più aggiunge %s cu ft a questa cabina.
+STNoteTallM = Un soffitto alto aggiunge aria da riscaldare. Ogni 10 cm di altezza in più aggiungono %s m³ a questa cabina.
+STRulesHeading = La stessa cabina secondo ciascuna regola pubblicata
+STRulesColRule = Regola
+STRulesColSurface = Vetro e pietra valgono
+STRulesColVolume = Volume calcolato
+STRuleHuumNA = HUUM, scheda nordamericana
+STRuleLogSuffix = (pareti in tronchi × 1,5)
+STPerFt = %s cu ft per sq ft
+STPerM = %s m³ per m²
+STRuleAsk = chiedi al produttore
+STRuleKw = %s, %s kW a 1 kW per m³
+STRulesNoteLog = HUUM conta una parete in tronchi come superficie non isolata in base alla sua area invece di usare un coefficiente, quindi questo calcolatore non stima un valore HUUM per una cabina in tronchi.
+STRulesNoteCold = I produttori non concordano su quanto pesi una superficie fredda. Il risultato sopra usa il valore di Harvia, quello intermedio.
+STRulesNoteNone = Senza vetro né pietra da aggiungere, le tre regole danno lo stesso volume.
+STWarning = Verifica sempre con il produttore della stufa e con un elettricista abilitato. È una stima indicativa: non conosce isolamento, ventilazione, clima né impianto elettrico. Il manuale della stufa ha l'ultima parola su volume della cabina, distanze di sicurezza, interruttore e sezione dei cavi.
+STMethodHeading = Come si calcola la potenza
+STMethod1 = Volume della cabina: lunghezza × larghezza × altezza del soffitto, misurate all'interno della cabina.
+STMethod2 = Superfici fredde: vetro, pietra, piastrelle, mattoni e calcestruzzo senza isolamento dietro assorbono calore. Harvia conta ogni metro quadrato di tale superficie come 1,2 m³ di volume in più (circa 3,9 cu ft per ogni sq ft). HUUM conta 1 m³.
+STMethod3 = Pareti in tronchi: se le pareti interne sono in tronchi a vista, Harvia moltiplica il volume della cabina per 1,5.
+STMethod4 = Dal volume alla potenza: Harvia e HUUM indicano in media 1 kW di potenza della stufa per ogni metro cubo di volume calcolato. È il limite superiore dell'intervallo mostrato.
+STMethod5 = Il limite inferiore dell'intervallo: l'esempio di calcolo di Harvia assegna a un volume calcolato di circa 8,5 m³ un minimo di 6 kW. È lo stesso rapporto della regola rapida citata da molti rivenditori nordamericani, 1 kW ogni 50 cu ft.
+STMethod6 = Le stufe a legna si scelgono in base al volume di cabina per cui sono adatte, non in kilowatt; per una stufa a legna il risultato è quindi solo il volume calcolato.
+STSources = Fonti: assistenza Harvia, «How do I select the correct heater power?»; guida al dimensionamento HUUM e scheda nordamericana «Sizing Your HUUM».
+STTValue = Temperatura
+STTFromF = da °F a °C
+STTFromC = da °C a °F
+STTSubmit = Converti
+STTResult = %s = %s
+STTEmpty = Scrivi una temperatura e premi Converti.
+STTErrMissing = Inserisci una temperatura, per esempio 180 °F o 80 °C.
+STTErrRange = Inserisci una temperatura tra -60 e 300.
+STTFormulaF = Formula: °C = (°F − 32) × 5 ÷ 9
+STTFormulaC = Formula: °F = °C × 9 ÷ 5 + 32
+STTTableCaption = Letture comuni del termometro della sauna, arrotondate a un decimale
+STBoxHeaterLink = Calcolatore della potenza della stufa per sauna →
+STCredit = Sauna Tools di DIVELUX. Altri strumenti gratuiti per la sauna:
+
+# Module number 493321
+Module493321Name = Sauna Tools
+Module493321Desc = Calcolatore della potenza della stufa per sauna e convertitore °F/°C, con un widget per la home
+Permission49332101 = Usare il calcolatore della stufa per sauna e il convertitore di temperatura
